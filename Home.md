@@ -5,6 +5,8 @@ In very simplistic terms *hybrid publishing* can be described as any publishing 
 
 During the course of this workshop, in collaboration with its participants, I plan to put into action a hybrid publishing workflow for the production of a hybrid publication, with at least two public instances of the same content. I would also like to push this goal beyond the conventional forms - the paper book, the ebook, and the website - and explore what other public manifestations can be generated within a hybrid publishing workflow.
 
+We'll be working from the a *Theory on Demand* manuscript.
+
 ## Planning
 * [[Day 1]]
   * Introduction to Hybrid Publishing: at INC and WdKA
