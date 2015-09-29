@@ -46,7 +46,7 @@ During the course of this workshop, in collaboration with its participants, I pl
      * (windows) http://markdownpad.com/
      * (windows) [Downwrite](http://apps.microsoft.com/windows/en-us/app/c29f4ab5-e115-49ae-8c92-a7f6950e2ee3) 
 
-* Git
+* **Git**
    * (Mac) git is included in [Xcode](https://developer.apple.com/xcode/download/), so install **XCode**.
    * (Windows) https://git-scm.com/download/win
    * Linux)( - use you package repository 
