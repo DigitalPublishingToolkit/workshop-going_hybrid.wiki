@@ -12,12 +12,14 @@ We'll be working from the a *Theory on Demand* manuscript.
   * Introduction to Hybrid Publishing: at INC and WdKA
   * Turning a manuscript into and EPUB and ICML 
   * Essential tools: Markup, Pandoc, Text editor, Calibre
-  * Hybrid Publishing Resources (makefile) 
+
 * [[Day 2]]
+  * Hybrid Publishing Resources (makefile) 
   * Git
-  * Working toguether 
-  * Rethinking Epub - 
+  * Working together 
+
 * [[Day 3]]
+  * Rethinking Epub - 
   * experimentation with Hybrid Publishing (what other forms can be emerge from the same content?)
   * feedback to workflow
 
