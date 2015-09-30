@@ -25,8 +25,8 @@
 
 # Assignment
 Divide yourself according to the roles:
-* **Editor** responsible for 
-    * creating a correctly styled manuscript, by using styles and following (INC's style-guide)[https://github.com/DigitalPublishingToolkit/Hybrid-Publishing-Resources/wiki/INC-styleguide] ; As well as converting the .docx manuscript to markdown
+* **Editor** is responsible for: 
+    * creating a correctly styled manuscript, by using styles and following [INC's style-guide](https://github.com/DigitalPublishingToolkit/Hybrid-Publishing-Resources/wiki/INC-styleguide) ; As well as converting the .docx manuscript to markdown
     * ensure the markdown files follow the [INC's essay template](https://github.com/DigitalPublishingToolkit/Hybrid-Publishing-Resources/wiki/INC-template-essay)
     * at a later stage proof-read the print or epub versions and make necessary corrections in Markdown file 
   
