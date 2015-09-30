@@ -30,15 +30,22 @@ but the publishing processes are less visible and harder to interact with. Also 
    * wiki pages (graduation works from 2015): http://pzwiki.wdka.nl/mediadesign/Category:2015
    * website: http://pzimediadesign.nl/
 
-# Essential tools: Markup, Pandoc, Text editor, Calibre
+# Essential tools: text processor, Markup, Pandoc, Text editor, Calibre
+* Office like text processor
 * [Markdown](https://daringfireball.net/projects/markdown/syntax) - why markdown?
 * [Pandoc](http://pandoc.org/) - a markup convert
 ![Pandoc possible conversions](http://pandoc.org/diagram.jpg)
 
 
 # Turning a manuscript into Markdown, EPUB and ICML with Pandoc 
-* Download the manuscript ....
-* save it on a specific folder for this workshop 
+## Styling the manuscript inside Word: introducing structural meaning to the text 
+* Download one file from the Gray Zones manuscripts: http://publicationstation.wdka.hro.nl/andre/Gray_Zones/ 
+* save it on a specific folder dedicated this workshop 
+* open it in your text processors and style it according to [INC's style-guide](https://github.com/DigitalPublishingToolkit/Hybrid-Publishing-Resources/wiki/INC-styleguide)
+* save it in ****.docx****
+
+
+## Converting the .docx to a Markdown plain-text file
 * open your computer's Terminal
 * navigate to that specific folder by
 typing: `cd ` (with a space at end) and dragging and dropping to the terminal the specific folder, and pressing enter.
@@ -46,17 +53,26 @@ typing: `cd ` (with a space at end) and dragging and dropping to the terminal th
 Use Pandoc to convert a .docx to a markdown plain text file
 `pandoc ...`
 
+**Markdown will be the working document. The working format.** It will be here that the changes and corrections will occur. The .docx is what INC receive's usually from the author and needs to 
+
+## Converting the Markdown to HTML
 Use Pandoc to convert an HTML page
 
-Use Pandoc to convert the markdown file to EPUB.
+* simple 
+* w/ CSS 
+
+## converting the Markdown to EPUB.
 `pandoc ...`
+* simple 
+* w/ CSS
 
-Use Pandoc to convert the markdown file to an ICML file.
+## Use Pandoc to convert the markdown file to an ICML file.
+
+* place in inDesing
+* common errors
+* work with the file untill 
 
 
-# Hybrid Publishing Resources (makefile) 
-* HPR - a easier and more integrated way to perform all the previous steps
-   * makefile - functions a recipe book that can be called to produce different outputs: ICML, EPUB, etc (more recipes can be added to it) 
 
 # Assignment
 Try go through the conversion processes we did: 
@@ -64,8 +80,25 @@ Try go through the conversion processes we did:
 * format it using styles,
 * using Pandoc convert it to Markdown
 * edit the Markdown file
-* using Pandoc try creating an HTML page, EPUB or ICML for indesign
+* using Pandoc create an HTML page, EPUB or ICML for indesign
+* if you work often with inDesign attempt to:
+   * style your project without breaking the connection to its ICML source
+   * introduce changes in the Markdown file; Convert that Markdown file to ICML (under the same filename you first place in the inDesign project); Observer if the changes you introduced in the Markdown propagate to the inDesign project. 
 
+
+
+
+
+
+----
+For next day:
+
+# Hybrid Publishing Resources (makefile) 
+* HPR - a easier and more integrated way to perform all the previous steps
+   * makefile - functions a recipe book that can be called to produce different outputs: ICML, EPUB, etc (more recipes can be added to it) 
+
+
+# Assignment
 Divide yourself according to the roles:
 * **Editor** is responsible for: 
     * creating a correctly styled manuscript, by using styles and following [INC's style-guide](https://github.com/DigitalPublishingToolkit/Hybrid-Publishing-Resources/wiki/INC-styleguide) ; As well as converting the .docx manuscript to markdown
