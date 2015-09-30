@@ -59,7 +59,7 @@ We'll be working from the a *Theory on Demand* manuscript.
      * (mac) https://mac.github.com/    
      * (windows) https://windows.github.com/ 
 
-* **Familiarize yourself with Markdown** inhttp://daringfireball.net/projects/markdown/syntax. If you'd like to try writing in Markdown [MacDown editor](http://macdown.uranusjr.com/) is a good starting point.
+* **Familiarize yourself with Markdown** in http://daringfireball.net/projects/markdown/syntax. If you'd like to try writing in Markdown [MacDown editor](http://macdown.uranusjr.com/) is a good starting point.
 
 
 ### Note on Operating Systems
