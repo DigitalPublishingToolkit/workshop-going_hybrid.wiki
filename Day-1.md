@@ -49,29 +49,47 @@ but the publishing processes are less visible and harder to interact with. Also 
 * open your computer's Terminal
 * navigate to that specific folder by
 typing: `cd ` (with a space at end) and dragging and dropping to the terminal the specific folder, and pressing enter.
+* with Pandoc to convert a .docx to a markdown plain text file
 
-Use Pandoc to convert a .docx to a markdown plain text file
-`pandoc ...`
+`pandoc --from=docx --to=markdown --atx-headers --output=mymarkdownfile.md mydocfile.docx`
 
+* ` --atx-headers` option: results in use nice Markdown headers: `##`
+ 
 **Markdown will be the working document. The working format.** It will be here that the changes and corrections will occur. The .docx is what INC receive's usually from the author and needs to 
 
 ## Converting the Markdown to HTML
-Use Pandoc to convert an HTML page
+`pandoc --standalone --from=markdown --to=html --output=myhtmlfile.html mymarkdownfile.md`
 
-* simple 
-* w/ CSS 
+* `--standalone` option: results in a HTML file with all the necessary DOCTYPE, html, head and body tag. If you perform the same conversion without `--standalone` only the content will be converted.
+
+`pandoc --standalone --from=markdown --to=html --css=style.css --output=myhtmlfile.html mymarkdownfile.md`
+
+* `--css` let you include a style-sheet in the resulting HTML file.
 
 ## converting the Markdown to EPUB.
-`pandoc ...`
-* simple 
-* w/ CSS
+`pandoc --from markdown --to epub3 --self-contained --output=mybook.epub mymarkdownfile.md`
+
+(maybe for day 3)
+`pandoc --from markdown --to epub3 --self-contained --epub-chapter-level=1 --epub-stylesheet=styles.epub.css --epub-cover-image=cover.jpg --epub-metadata=metadata.xml --toc-depth=1 --output=mybook.epub mymarkdownfile.md`
+
+* `--epub-chapter-level` - at what heading level will the chapter brakes occur 
+* `--toc-depth` - what heading level will be present in the Table of Contents
+
+### view the result: Calibre
+`ebook-viewer mybook.epub`
+
+* ebook-viewer is Calibre's EPUB reader application
 
 ## Use Pandoc to convert the markdown file to an ICML file.
+`pandoc --from markdown --to icml --self-contained --output=mybook.icml mymarkdownfile.md`
 
-* place in inDesing
+* `icml` is a markup, based in XML, used by Adobe's own text editor inCopy. 
+ICML is this format that tries to integrate writing and layout, inside Adobe's ecosystem. There is no requisite to stay within that ecosystem. Since Pandoc can produce ICML any markup can be converted to ICML, and integrated into inDesgin.
+
+### Inside inDesign
+* place it inDesing
 * common errors
 * work with the file untill 
-
 
 
 # Assignment
