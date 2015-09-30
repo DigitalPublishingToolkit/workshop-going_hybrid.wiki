@@ -12,7 +12,7 @@ We'll be working from the a *Theory on Demand* manuscript.
   * Introduction to Hybrid Publishing: at INC and WdKA
   * Turning a manuscript into and EPUB and ICML 
   * Essential tools: Markup, Pandoc, Text editor, Calibre
-  * Gottfried interface 
+  * Hybrid Publishing Resources (makefile) 
 * [[Day 2]]
   * Git
   * Working toguether 
