@@ -31,19 +31,39 @@ but the publishing processes are less visible and harder to interact with. Also 
    * website: http://pzimediadesign.nl/
 
 # Essential tools: Markup, Pandoc, Text editor, Calibre
-* [Markup](https://daringfireball.net/projects/markdown/syntax) - why markup?
-* [Pandoc](http://pandoc.org/) - way to convert .docx to markdown
+* [Markdown](https://daringfireball.net/projects/markdown/syntax) - why markdown?
+* [Pandoc](http://pandoc.org/) - a markup convert
+![Pandoc possible conversions](http://pandoc.org/diagram.jpg)
+
 
 # Turning a manuscript into Markdown, EPUB and ICML with Pandoc 
+* Download the manuscript ....
+* save it on a specific folder for this workshop 
+* open your computer's Terminal
+* navigate to that specific folder by
+typing: `cd ` (with a space at end) and dragging and dropping to the terminal the specific folder, and pressing enter.
 
+Use Pandoc to convert a .docx to a markdown plain text file
+`pandoc ...`
 
-* Pandoc - convert markdown to EPUB and ICML
+Use Pandoc to convert an HTML page
+
+Use Pandoc to convert the markdown file to EPUB.
+`pandoc ...`
+
 
 # Hybrid Publishing Resources (makefile) 
 * HPR - a easier and more integrated way to perform all the previous steps
    * makefile - functions a recipe book that can be called to produce different outputs: ICML, EPUB, etc (more recipes can be added to it) 
 
 # Assignment
+Try go through the conversion processes we did: 
+* create a docx document
+* format it using styles,
+* using Pandoc convert it to Markdown
+* edit the Markdown file
+* using Pandoc try creating an HTML page, EPUB or ICML for indesign
+
 Divide yourself according to the roles:
 * **Editor** is responsible for: 
     * creating a correctly styled manuscript, by using styles and following [INC's style-guide](https://github.com/DigitalPublishingToolkit/Hybrid-Publishing-Resources/wiki/INC-styleguide) ; As well as converting the .docx manuscript to markdown
