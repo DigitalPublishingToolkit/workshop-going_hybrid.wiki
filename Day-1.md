@@ -51,6 +51,8 @@ Use Pandoc to convert an HTML page
 Use Pandoc to convert the markdown file to EPUB.
 `pandoc ...`
 
+Use Pandoc to convert the markdown file to an ICML file.
+
 
 # Hybrid Publishing Resources (makefile) 
 * HPR - a easier and more integrated way to perform all the previous steps
