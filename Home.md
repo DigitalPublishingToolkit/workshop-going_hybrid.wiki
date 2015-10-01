@@ -1,6 +1,6 @@
 # Going Hybrid, Together
 
-**Participants: **
+**Participants:**
 Miriam, Joana, Jess, Intent, Josip, Anastacia, Karina, Wahid, Lena.
 
  
