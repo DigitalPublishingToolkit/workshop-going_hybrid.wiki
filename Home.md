@@ -1,5 +1,11 @@
 # Going Hybrid, Together
 
+**Participants: **
+Miriam, Joana, Jess, Intent, Josip, Anastacia, Karina, Wahid, Lena.
+
+ 
+
+
 ## Synopsis
 In very simplistic terms *hybrid publishing* can be described as any publishing process that translates the same content into two or more publishable forms, under the constraints of keeping all work under a single workflow and having source content and publishable products interlinked, so that changes in the content can propagate to the products.
 
