@@ -1,7 +1,3 @@
-# 3 Roles:
-* Editor
-* Designer
-* Developer
 
 # Git
 Essential commands:
@@ -11,11 +7,17 @@ Essential commands:
 * `commit`
 * `push`
 
-Essential concepts:
+## Essential concepts:
 * remote (repository): 
      * github is the place where remotes as stored
      * you only send files to remote when you `push` them.
 * local repository: your local git on your computer
+
+
+# 3 Roles:
+* Editor
+* Designer
+* Developer
 
 # Hybrid Publishing Resources (makefile) 
 https://github.com/DigitalPublishingToolkit/Hybrid-Publishing-Resources
