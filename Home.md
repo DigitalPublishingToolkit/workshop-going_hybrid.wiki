@@ -1,7 +1,8 @@
 # Going Hybrid, Together
 
-**Participants:**
-Miriam, Joana, Jess, Intent, Josip, Anastacia, Karina, Wahid, Lena.
+**Participants & Github- usernames:**
+Miriam (mirias), Joana (JoBCB), Jess (jessvan), Inte (ingloe) , Josip, Anastacia, Karina (zavidova), Wahid, Lena, Andre (andrecastro0o).
+
 
  
 
