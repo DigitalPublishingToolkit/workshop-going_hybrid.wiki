@@ -11,6 +11,12 @@ Essential commands:
 * `commit`
 * `push`
 
+Essential concepts:
+* remote (repository): 
+     * github is the place where remotes as stored
+     * you only send files to remote when you `push` them.
+* local repository: your local git on your computer
+
 # Hybrid Publishing Resources (makefile) 
 https://github.com/DigitalPublishingToolkit/Hybrid-Publishing-Resources
 
@@ -22,22 +28,36 @@ At the core of HPR is a `makefile` that functions a recipe book that can be call
 
 # Work-session
 Using:
-* Gray Zones reader - [download original files](http://publicationstation.wdka.hro.nl/andre/Gray_Zones/Gray_Zones.zip]
+* Gray Zones reader - [download original files](http://publicationstation.wdka.hro.nl/andre/Gray_Zones/Gray_Zones.zip)
 * 3 work groups: editors, designers, developers
 * [Hybrid publishing resources](https://github.com/DigitalPublishingToolkit/Hybrid-Publishing-Resources)
 * Git and [Github](https://github.com/DigitalPublishingToolkit)
 
-**Work towards creating 2 outputs from this publication: an epub and a pdf.**
+**Work towards creating at least 2 outputs from this publication: an epub and a pdf.**
 
 ## Steps:
 ### Developers: Prepare the work environment
+* clone [Hybrid publishing resources](https://github.com/DigitalPublishingToolkit/Hybrid-Publishing-Resources)
+* remove the `.git` folder - by doing that this **will stop being a git repository**
+* `make folder` - create folder structure of publication development project
+* include the manuscript files onto this project's `docx/` folder
+
+* ensure that **manuscript files** are: 
+* **store in docx format** 
+* **are numbered**, starting from 01, 02, ... according to their order
+* **have no spaces, commas, or dots, except for the file extension**
+* **include only ASCII characters**, no Á,À,õ, etc..
+     
+* create a new git repository on this folder 
+* add to git all files and folders
+* create a new github repository for the project
+* push your local git repository to github remote repository
 
 ### All: Clone project
-
-Clone the project (git repository) to you local machine.
+* clone the project (git repository)  to you local computer
 
 ### Editors: Prepare docx and create Markdown files
-Group: 
+* Correctly mark the docx manuscript files.
 
 ### Designers: Work on Epub style/identity 
 
