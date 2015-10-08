@@ -1,6 +1,7 @@
 
 # Git
 Essential commands:
+* `clone`
 * `pull`
 * `add`
 * `checkout --`
