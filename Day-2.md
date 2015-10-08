@@ -16,9 +16,36 @@ Essential commands:
 
 
 # 3 Roles:
-* Editor
-* Designer
-* Developer
+
+*the workflow demands that you think together about the outcomes from the start* 
+
+Horizontal
+
+* Developer: 
+     * quality check - validation
+     * (hard to separate )
+     * <s>do conversions</s> troubleshooting
+     * facilitate tools to facilitate production and work-process
+     * document tools  
+     * creative process - defining outcomes
+
+* Editor: 
+       * editing the docx document
+       * converting to markdown, and quality checking
+       * works on copy editing (markdown), 
+       * the structure of the original text (markdown)
+       * defines the structure and value to elements - marks up the content based on style-guide. 
+       * works on the skeleton 
+       * quality check - validation
+
+* Designer: 
+      * styling: style-sheet, is doing the styling of that content
+      * layout
+      * quality check - validation (checking color space, etc)
+      * preparing files for print
+      * producing extra visual material  
+
+
 
 # Hybrid Publishing Resources (makefile) 
 https://github.com/DigitalPublishingToolkit/Hybrid-Publishing-Resources
