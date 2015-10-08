@@ -22,11 +22,11 @@ Essential commands:
 # Hybrid Publishing Resources (makefile) 
 https://github.com/DigitalPublishingToolkit/Hybrid-Publishing-Resources
 
-HPR - a easier and more integrated way to perform all the necessary Pandoc conversions in more automated, simpler way.
+HPR - integrated way to perform Pandoc conversions. In a more automated and simpler way.
 
-At the core of HPR is a `makefile` that functions a recipe book that can be called to produce different outputs: ICML, EPUB, etc (more recipes can be added to it) 
+`makefile` - that functions as a recipe book. It can be called to produce different outputs: ICML, EPUB, etc (more recipes can be added to it). 
 
-`From Manuscript to EPUB` - a set of **instructions on how to go from a manuscript to an EPUB** can be found in https://github.com/DigitalPublishingToolkit/Hybrid-Publishing-Resources/wiki/From-Manuscript-to-EPUB
+`From Manuscript to EPUB` - **instructions on how to go from a manuscript to an EPUB** can be found in https://github.com/DigitalPublishingToolkit/Hybrid-Publishing-Resources/wiki/From-Manuscript-to-EPUB
 
 # Work-session
 Using:
