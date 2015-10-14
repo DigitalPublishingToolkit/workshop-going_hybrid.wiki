@@ -21,7 +21,7 @@
 
 ## Example of Publication proposal:
 ### What
-A publication of Neal Stephenson's [Mother Earth Mother Board](http://archive.wired.com/wired/archive/4.12/ffglass.html) where **the geography coordinates **that permeated the book and signal the author's location, as he in investigates the Internet infrastructure by following cable laying teams around the world, **will serve as a table-of-content, reading compass and visual background** to Stephon's text.
+A publication of Neal Stephenson's [Mother Earth Mother Board](http://archive.wired.com/wired/archive/4.12/ffglass.html) where **the geography coordinates** permeated the book and signal the author's location, as he in investigates the Internet infrastructure by following cable laying teams around the world, **will serve as a table-of-content, reading compass and visual background** to Stephon's text in a Web browser.
 
 `img`
 
