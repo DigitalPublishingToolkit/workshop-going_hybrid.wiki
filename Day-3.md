@@ -13,9 +13,9 @@
 
 **Discuss and elaborate a simple presentation or proposal for the new form of your work.**
 * Focus on the
-  * _What_:  a description of the form
-  * _Why_: why does this form makes sense to content in question
-  * _How_: what steps will you need in order to achieve the intended publication result
+  * *What*:  a description of the form
+  * *Why*: why does this form makes sense to content in question
+  * *How*: what steps will you need in order to achieve the intended publication result
 * Use visual means, and if you can small and simple prototypes to make your ideas come across
 * Use an [etherpad](http://piratepad.net/) to write down ideas and organize you proposal collectively
 
@@ -23,7 +23,7 @@
 ### What
 A publication of Neal Stephenson's [Mother Earth Mother Board](http://archive.wired.com/wired/archive/4.12/ffglass.html) where **the geography coordinates** permeated the book and signal the author's location, as he in investigates the Internet infrastructure by following cable laying teams around the world, **will serve as a table-of-content, reading compass and visual background** to Stephon's text in a Web browser.
 
-`img`
+![sketch](http://publicationstation.wdka.hro.nl/andre/MotherEarth.png)
 
 ### Why
 The non-sequential nature of the text, as well as its many locations around the world, can be emphasized and journey that the reader undertakes can be more vivid if satellite images of these locations are used. 
