@@ -26,9 +26,9 @@ We'll be working from the a *Theory on Demand* manuscript.
   * Working together 
 
 * [[Day 3]]
-  * Rethinking Epub - 
+  * current state of publication development 
   * experimentation with Hybrid Publishing (what other forms can be emerge from the same content?)
-  * feedback to workflow
+  * feedback to workflow and workshop
 
 ## Reading List
 * Day 1
